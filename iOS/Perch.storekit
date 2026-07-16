@@ -1,0 +1,29 @@
+{
+  "identifier" : "perch",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "perch_pro_unlock",
+      "localizations" : [
+        {
+          "description" : "Unlocks unlimited plants and custom stand/sit interval scheduling",
+          "displayName" : "Perch Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "perch_pro_unlock",
+      "referenceName" : "Perch Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
